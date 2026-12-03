@@ -26,7 +26,7 @@
     <message>
         <location filename="../default_model.cpp" line="146"/>
         <source>Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../default_model.cpp" line="149"/>
@@ -54,7 +54,7 @@
     <message>
         <location filename="../edit_action_dialog.ui" line="31"/>
         <source>&amp;Shortcut:</source>
-        <translation>Īsinājum&amp;taustiņš:</translation>
+        <translation>&amp;Saīsne:</translation>
     </message>
     <message>
         <location filename="../edit_action_dialog.ui" line="74"/>
@@ -187,7 +187,7 @@
         <location filename="../main_window.cpp" line="195"/>
         <source>Your defined shortcuts will be removed.
 Do you want to proceed?</source>
-        <translation>Jūsu definētie īsinājumtaustiņi tiks noņemti.
+        <translation>Jūsu definētās saīsnes tiks noņemtas.
 Vai vēlaties turpināt?</translation>
     </message>
 </context>
@@ -203,9 +203,9 @@ Vai vēlaties turpināt?</translation>
         <source>LXQt globalkeys are currently unsupported under Wayland.
 
 Global shortcuts can be configured in the settings of the compositor instead.</source>
-        <translation>LXQt globālie īsinājumtaustiņi Wayland vidē pašlaik netiek atbalstīti.
+        <translation>LXQt globālās saīsnes Wayland vidē pašlaik netiek atbalstītas.
 
-Globālos īsinājumtaustiņus tā vietā var konfigurēt kompozitora iestatījumos.</translation>
+Globālās saīsnes tā vietā var konfigurēt kompozitora iestatījumos.</translation>
     </message>
 </context>
 </TS>
