@@ -14,11 +14,6 @@ option(UPDATE_TRANSLATIONS "Update source translation translations/*.ts files" O
 set(LXQT_MINIMUM_VERSION "2.5.0")
 set(QT_MINIMUM_VERSION "6.10.0")
 
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
-set(CMAKE_POSITION_INDEPENDENT_CODE ON)
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTOUIC ON)
-
 find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
 include(LXQtTranslate)
 include(LXQtCreatePkgConfigFile)
