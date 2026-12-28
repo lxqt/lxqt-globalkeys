@@ -14,15 +14,14 @@ option(UPDATE_TRANSLATIONS "Update source translation translations/*.ts files" O
 set(LXQT_MINIMUM_VERSION "2.5.0")
 set(QT_MINIMUM_VERSION "6.10.0")
 
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
-set(CMAKE_POSITION_INDEPENDENT_CODE ON)
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTOUIC ON)
+find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
+include(LXQtTranslate)
+include(LXQtCreatePkgConfigFile)
+include(LXQtCreatePortableHeaders)
 
 find_package(Qt6DBus ${QT_MINIMUM_VERSION} REQUIRED)
 find_package(Qt6LinguistTools ${QT_MINIMUM_VERSION} REQUIRED)
 find_package(Qt6Widgets ${QT_MINIMUM_VERSION} REQUIRED)
-find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
 
 # Version
 set(LXQT_GLOBALKEYS_MAJOR_VERSION 2)
@@ -30,12 +29,6 @@ set(LXQT_GLOBALKEYS_MINOR_VERSION 5)
 set(LXQT_GLOBALKEYS_PATCH_VERSION 0)
 set(LXQT_GLOBALKEYS_VERSION ${LXQT_GLOBALKEYS_MAJOR_VERSION}.${LXQT_GLOBALKEYS_MINOR_VERSION}.${LXQT_GLOBALKEYS_PATCH_VERSION})
 add_definitions("-DLXQT_GLOBALKEYS_VERSION=\"${LXQT_GLOBALKEYS_VERSION}\"")
-
-include(LXQtPreventInSourceBuilds)
-include(LXQtTranslate)
-include(LXQtCreatePkgConfigFile)
-include(LXQtCreatePortableHeaders)
-include(LXQtCompilerSettings NO_POLICY_SCOPE)
 
 include(GNUInstallDirs) # Standard directories for installation
 include(CMakePackageConfigHelpers)
