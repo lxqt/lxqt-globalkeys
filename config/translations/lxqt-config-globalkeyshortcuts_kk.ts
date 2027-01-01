@@ -11,7 +11,7 @@
     <message>
         <location filename="../default_model.cpp" line="52"/>
         <source>DBus call</source>
-        <translation>DBus шақыруы</translation>
+        <translation>D-Bus шақыруы</translation>
     </message>
     <message>
         <location filename="../default_model.cpp" line="53"/>
@@ -26,7 +26,7 @@
     <message>
         <location filename="../default_model.cpp" line="146"/>
         <source>Shortcut</source>
-        <translation>Жарлық</translation>
+        <translation>Пернелер тіркесімі</translation>
     </message>
     <message>
         <location filename="../default_model.cpp" line="149"/>
@@ -54,7 +54,7 @@
     <message>
         <location filename="../edit_action_dialog.ui" line="31"/>
         <source>&amp;Shortcut:</source>
-        <translation>&amp;Жарлық:</translation>
+        <translation>&amp;Пернелер тіркесімі:</translation>
     </message>
     <message>
         <location filename="../edit_action_dialog.ui" line="74"/>
@@ -74,7 +74,7 @@
     <message>
         <location filename="../edit_action_dialog.ui" line="109"/>
         <source>&amp;DBus message</source>
-        <translation>&amp;DBus хабарламасы</translation>
+        <translation>&amp;D-Bus хабары</translation>
     </message>
     <message>
         <location filename="../edit_action_dialog.ui" line="118"/>
@@ -89,7 +89,7 @@
     <message>
         <location filename="../edit_action_dialog.ui" line="206"/>
         <source>S&amp;ervice:</source>
-        <translation>С&amp;ервис:</translation>
+        <translation>Қы&amp;змет:</translation>
     </message>
     <message>
         <location filename="../edit_action_dialog.ui" line="219"/>
@@ -112,7 +112,7 @@
     <message>
         <location filename="../main_window.ui" line="14"/>
         <source>Global Actions Manager</source>
-        <translation>Глобалды әрекеттер менеджері</translation>
+        <translation>Глобалды әрекеттерді басқару</translation>
     </message>
     <message>
         <location filename="../main_window.ui" line="27"/>
@@ -127,7 +127,7 @@
     <message>
         <location filename="../main_window.ui" line="82"/>
         <source>Remove</source>
-        <translation>Өшіру</translation>
+        <translation>Алып тастау</translation>
     </message>
     <message>
         <location filename="../main_window.ui" line="92"/>
@@ -142,7 +142,7 @@
     <message>
         <location filename="../main_window.ui" line="135"/>
         <source>Multiple actions behavior:</source>
-        <translation>Бірнеше әрекет мінез-құлығы:</translation>
+        <translation>Бірнеше әрекетке бір тіркесім тағайындалса:</translation>
     </message>
     <message>
         <location filename="../main_window.ui" line="143"/>
@@ -160,7 +160,7 @@
         <location filename="../main_window.ui" line="153"/>
         <source>None</source>
         <comment>globalkeys/config/multipleActions</comment>
-        <translation>Ешнәрсе</translation>
+        <translation>Ешқайсысы</translation>
     </message>
     <message>
         <location filename="../main_window.ui" line="158"/>
@@ -171,7 +171,7 @@
     <message>
         <location filename="../main_window.ui" line="183"/>
         <source>Default</source>
-        <translation>Бастапқы</translation>
+        <translation>Әдепкі</translation>
     </message>
     <message>
         <location filename="../main_window.ui" line="207"/>
@@ -181,14 +181,14 @@
     <message>
         <location filename="../main_window.cpp" line="194"/>
         <source>Restore Default</source>
-        <translation>Әдепкі қалпына келтіру</translation>
+        <translation>Әдепкі баптауларды қалпына келтіру</translation>
     </message>
     <message>
         <location filename="../main_window.cpp" line="195"/>
         <source>Your defined shortcuts will be removed.
 Do you want to proceed?</source>
-        <translation>Сіздің анықталған жарлықтарыңыз өшіріледі.
-Жалғастырғыңыз келе ме?</translation>
+        <translation>Өзіңіз тағайындаған пернелер тіркесімдері өшіріледі.
+Жалғастыру керек пе?</translation>
     </message>
 </context>
 <context>
@@ -196,16 +196,15 @@ Do you want to proceed?</source>
     <message>
         <location filename="../main.cpp" line="51"/>
         <source>Platform Unsupported</source>
-        <translation>Платформаға қолдау жоқ</translation>
+        <translation>Платформаға қолдау көрсетілмейді</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="52"/>
         <source>LXQt globalkeys are currently unsupported under Wayland.
 
 Global shortcuts can be configured in the settings of the compositor instead.</source>
-        <translation>LXQt глобалды жарлықтарына қазіргі уақытта Wayland жүйесінде қолдау көрсетілмейді.
-
-Глобалды жарлықтарды композитордың баптауларында баптауға болады.</translation>
+        <translation>Wayland ортасы қазір LXQt глобалды пернелер тіркесімдерін қолдамайды.
+Глобалды пернелер тіркесімдерін композитор баптауларынан орнатуға болады.</translation>
     </message>
 </context>
 </TS>
